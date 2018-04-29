@@ -1,5 +1,3 @@
-# FAQ
-
 ## In what ways can I customize the theme?
 There are four variables at the top of the theme:
 #### The background image
