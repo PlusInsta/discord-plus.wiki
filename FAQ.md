@@ -3,6 +3,12 @@ There are four variables at the top of the theme:
 #### The background image
 The background image that comes by default was made by me, but you can change it to anything you'd like as long as you have an URL.
 Have an image on your computer that you want to use? I recommend using [Imgur](imgur.com) to upload it, then paste the URL into your theme.
+
+Or you could just do like I did, and [grab an image of cardboard](http://designpackagingandtapes.co.za/wp-content/uploads/2015/09/cardboard.jpg)  from Google.
+
+![Cardboard background](https://dl.dropboxusercontent.com/s/vl9p63jxyv0cvpz/wiki_cardboard.png)
+¯\\\_(ツ)\_/¯
+
 #### The font
 Every person has their own favorite font. Maybe you like Roboto? Perhaps Verdana is more your thing. Or maybe your favorite font is Comic Sans! Either way, you can use any font as long as it's installed on your device.
 ```
@@ -11,10 +17,10 @@ DISCLAIMER: I do not endorse using Comic Sans with my theme.
 #### The roundness
 This should be self-explanatory if you know what a circle is. My theme is full of round things; round corners, round profile pictures, round message boxes, you name it. But maybe you hate shapes. Maybe you'd rather just look at square boxes. Well, I gave you the option to do just that.
 
-...or you could set the roundness to max and witness true chaos.
+...or you could set the roundness to max and witness [true chaos](https://www.dropbox.com/s/h8iypbjp5iuduwd/wiki_truechaos.png?dl=0).
 
 #### The accent color
-By default, the theme comes with an accent color that matches the background. But, if you had, say, a Razer background, you'd obviously want the accent color to be green. With this option, you can change the accent color to anything you'd like. If you need help on setting the value, try [Google's color picker](www.google.com/search?&q=rgb+color+picker). The transparency value doesn't matter unless you want semi-transparent accent colors.
+By default, the theme comes with an accent color that matches the background. But, if you had, say, a [Razer](https://www.dropbox.com/s/kabkzyas3q4iley/wiki_razer.png?dl=0) [background](http://www.legitreviews.com/wp-content/uploads/2016/07/Denial-esports-professional-gaming-razer-logo-2.jpg), you'd obviously want the accent color to be green. With this option, you can change the accent color to anything you'd like. If you need help on setting the value, try [Google's color picker](www.google.com/search?&q=rgb+color+picker). The transparency value doesn't matter unless you want semi-transparent accent colors.
 
 
 ## Help! X element is unthemed/broken/looks odd!
@@ -48,6 +54,8 @@ This theme is more or less of a one-man-job. You can contribute by opening issue
 If you're talking about **your discriminator being gone from the bottom left** or **the typing indicator not having text**, those are by design. I felt like the discriminator really doesn't need to be in the bottom left. It takes up valuable space, is only used for when people add you as a friend, and only reveals privacy concerns within screenshots.
 
 As for the typing indicator, that's just because I haven't found an efficient way to make it look good yet. There's space between the message box and messages that is simply too small for any legible text. Feel free to make a fork and ask for a merge if you think you've found a solution.
+
+Or you could just say I like minimalism.
 
 ## Discord should hire you!
 Haha...
