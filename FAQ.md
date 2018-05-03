@@ -31,10 +31,13 @@ It'd be preferable if you could give me some CSS, HTML, or at least tell me what
 Because I actually started working on this theme way back in March, but decided not to release it.
 After encouragement from friends, I made my theme available here on GitHub under version number 2.0.
 
+## What do you mean by "Material Design 2"?
+[I go into detail about that here.](https://github.com/PlusInsta/discord-plus/wiki/Design-goals#c-o-n-s-i-s-t-e-n-c-y)
 
 ## The background is black. What happened?
-Ouch. Discord probably changed their div classes again.
-Last time that happened, I had to spend hours chasing down the new class names.
+Three things could've happened.
+
+### 1: Discord changed their class names
 #### If you're using a release
 You should start by checking if there's a new release available.
 If I haven't made any new releases since then, open an issue.
@@ -42,20 +45,24 @@ If I haven't made any new releases since then, open an issue.
 Check if I made any new commits. If I did, download them to see if they work.
 If they don't, open an issue.
 
-It might also be because my [background](https://imgur.com/3AiL3yN), which is hosted on Imgur, got taken down. In the unlikely event that something like that happens, open an issue and I'll see what I can do.
+### 2: The background image got taken down
+It might be because my [background](https://imgur.com/3AiL3yN), which is hosted on Imgur, got taken down. In the unlikely event that something like that happens, open an issue and I'll see what I can do.
+
+### 3: BetterDiscord broke
+It could simply be because BetterDiscord broke. In that case, I can't help you.
 
 ## I want to contribute to the theme!
-This theme is more or less of a one-man-job. You can contribute by opening issues to give feedback, or reporting bugs.
+That's great to hear!
+
+First of all, make sure you've read the [design rules](https://github.com/PlusInsta/discord-plus/wiki/Design-goals) and/or went through my code at least once. If you feel like you've got a general feeling of how the theme works, I'm open to suggestions! Be it a part you feel is inconsistent, a better solution to a problem, or even a whole new part of the theme for things I haven't added yet, open a pull request and I'll see what I can do.
 
 ## Can I join your server?
-**No.**
+No.
+
+But I might make a new server dedicated to this theme (and maybe future GitHub projects of mine) if demand for it is shown.
 
 ## Why's X element missing?!
-If you're talking about **your discriminator being gone from the bottom left** or **the typing indicator not having text**, those are by design. I felt like the discriminator really doesn't need to be in the bottom left. It takes up valuable space, is only used for when people add you as a friend, and only reveals privacy concerns within screenshots.
-
-As for the typing indicator, that's just because I haven't found an efficient way to make it look good yet. There's space between the message box and messages that is simply too small for any legible text. Feel free to make a fork and ask for a merge if you think you've found a solution.
-
-Or you could just say I like minimalism.
+If you're talking about **your discriminator being gone from the bottom left** or **the typing indicator not having text**, those are because I like minimalism. If it's something else, that's not supposed to happen and should be filed as an issue.
 
 ## Discord should hire you!
 Haha...
@@ -65,10 +72,4 @@ Haha...
 Seriously though, my thing is more customization. If Discord looked like this by default, there'd be no fun in me even trying!
 
 ## My question isn't listed
-If it's an urgent question regarding a problem in my theme, open a feedback issue.
-
-If it's an unthemed element, open an issue.
-
-If it's about a bug, open an issue.
-
-If it's not any of the above, I can't help you.
+If it's something regarding the theme that doesn't fit neither issues or pull requests, you can contact me on Discord (@Insta#5528).
