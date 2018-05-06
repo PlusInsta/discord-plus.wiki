@@ -60,8 +60,11 @@ I don't think designs stay forever. Actually, [history says otherwise.](https://
 ### _lowercase italics, occasionally_
 ![lowercaseitalics](https://dl.dropboxusercontent.com/s/q5f239u8k3ucgtq/wiki_lowercaseitalics.PNG)
 
-### Sometimes, it's about being colorless until hovered over
+### ~~Sometimes, it's about being colorless until hovered over~~
+**This was removed in v2.0.3.**
+
 ![colors](https://dl.dropboxusercontent.com/s/5gs0ryh2yuvvdg2/wiki_colors.PNG)
+
 
 ### And sometimes, I just want to be minimalistic
 ![minimalism](https://dl.dropboxusercontent.com/s/clco8mg6a8m5734/wiki_minimalistic_typing.png)
