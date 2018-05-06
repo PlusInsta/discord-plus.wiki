@@ -20,7 +20,7 @@ This should be self-explanatory if you know what a circle is. My theme is full o
 ...or you could set the roundness to max and witness [true chaos](https://www.dropbox.com/s/h8iypbjp5iuduwd/wiki_truechaos.png?dl=0).
 
 #### The accent color
-By default, the theme comes with an accent color that matches the background. But, if you had, say, a [Razer](https://www.dropbox.com/s/kabkzyas3q4iley/wiki_razer.png?dl=0) [background](http://www.legitreviews.com/wp-content/uploads/2016/07/Denial-esports-professional-gaming-razer-logo-2.jpg), you'd obviously want the accent color to be green. With this option, you can change the accent color to anything you'd like. If you need help on setting the value, try [Google's color picker](https://www.google.com/search?&q=rgb+color+picker). The transparency value doesn't matter unless you want semi-transparent accent colors.
+By default, the theme comes with an accent color that matches the background. But, if you had, say, a [Razer](https://www.dropbox.com/s/kabkzyas3q4iley/wiki_razer.png?dl=0) [background](http://www.legitreviews.com/wp-content/uploads/2016/07/Denial-esports-professional-gaming-razer-logo-2.jpg), you'd obviously want the accent color to be green. With this option, you can change the accent color to anything you'd like. If you need help on setting the value, try [Google's color picker](https://www.google.com/search?&q=rgb+color+picker).
 
 
 ## Help! X element is unthemed/broken/looks odd!
