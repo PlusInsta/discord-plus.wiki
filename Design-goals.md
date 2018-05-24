@@ -43,19 +43,16 @@ I think making most backgrounds transparent rather than colored was a wise choic
 
 Poetry aside, translucent backgrounds actually do help the theme look way better. Rather than having that rigid, solid background, you're looking at soft shades of black and white, some of which even change color as you hover over them. Soft shades of black and white = better legibility = better usability. Rule #1 strikes again.
 
-## C o n s i s t e n c y
-Remember reading the tagline for the repo and thinking "Material Design 2? What the hell does he mean by that?"
+## Consistency
+Remember reading the tagline for the repo and thinking "Material Theme? What the hell is that?"
+Well, long story short, it's what Google called their new design rules. It's sleek and modern, featuring Round Stuff™ and Product Sans™. Unlike Material Design, though, Google seems a lot more consistent using this design than previous designs. A quick Google search (ironically) reveals just how broken Material Design was. If it weren't for this reform, I probably wouldn't have made this theme.
 
-I agree. This thing is nothing like Material Design 2, spare the font and round corners.
-
-Google's old Material Design was based on, well, materials. Making things feel real. Google has long since abandoned this style of thinking, opting for this round thing they're using now. Though it's undoubtedly a step up in terms of design, [they never stopped being inconsistent.](https://www.xda-developers.com/unstable-material-inconsistency-in-design/)
-
-I'm not alone when I say it's a point of frustration with Google's apps, and I know what it feels like to notice that _one thing_ that doesn't fit in. That's why I use variables anywhere I can; to make sure that if I change something, everything changes with it.
+Anyway, to the point: everything should look the same and have the same feel. The exception, of course, being...
 
 ## Liberty to experiment
-I don't think designs stay forever. Actually, [history says otherwise.](https://www.xda-developers.com/google-chrome-material-design-2-android-p/) Though that doesn't mean I'm gonna make major changes to my theme, I'm more open to experiment with different parts of the design.
+I don't think designs stay forever. Actually, [history says otherwise.](https://www.xda-developers.com/google-chrome-material-design-2-android-p/) Though that doesn't mean I'm gonna make major changes to my theme, I'm more open to experiment with different parts of the design. What this means in the end is that you'll often see minor changes to some parts of the themd.
 
-(Note: this rule is a rare exception to rule #6, and to a very small degree, rule #1)
+(Note: this rule is a rare exception to rule #6)
 
 ### _lowercase italics, occasionally_
 ![lowercaseitalics](https://dl.dropboxusercontent.com/s/q5f239u8k3ucgtq/wiki_lowercaseitalics.PNG)
