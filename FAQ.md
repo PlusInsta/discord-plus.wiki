@@ -31,9 +31,6 @@ It'd be preferable if you could give me some CSS, HTML, or at least tell me what
 Because I actually started working on this theme way back in March, but decided not to release it.
 After encouragement from friends, I made my theme available here on GitHub under version number 2.0.
 
-## What do you mean by "Material Design 2"?
-[I go into detail about that here.](https://github.com/PlusInsta/discord-plus/wiki/Design-goals#c-o-n-s-i-s-t-e-n-c-y)
-
 ## The background is black. What happened?
 Three things could've happened.
 
