@@ -63,10 +63,12 @@ If you're talking about **your discriminator being gone from the bottom left** o
 
 ## Discord should hire you!
 Haha...
-**no.**
-
+no.
 
 Seriously though, my thing is more customization. If Discord looked like this by default, there'd be no fun in me even trying!
+
+## Make another theme. NOW.
+https://github.com/PlusInsta/youtube-plus/
 
 ## My question isn't listed
 If it's something regarding the theme that doesn't fit neither issues or pull requests, you can contact me on Discord (@Insta#5528).
