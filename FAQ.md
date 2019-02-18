@@ -79,4 +79,4 @@ Seriously though, my thing is more customization. If Discord looked like this by
 https://github.com/PlusInsta/youtube-plus/
 
 ## My question isn't listed
-If it's something regarding the theme that doesn't fit neither issues or pull requests, you can contact me on Discord (@Insta#5528).
+If it's something regarding the theme that doesn't fit neither issues or pull requests, you can contact me on Discord (@Insta#0041).
