@@ -1,10 +1,10 @@
 ## In what ways can I customize the theme?
-There are four variables at the top of the theme:
-#### The background image
-The background image that comes by default was made by me, but you can change it to anything you'd like as long as you have an URL.
+There are four main variables at the top of the theme:
+#### The background
+The background image that comes by default was made by me, but you can change it to anything you'd like as long as you have an URL or hex value.
 Have an image on your computer that you want to use? I recommend using [Imgur](https://imgur.com) to upload it, then paste the URL into your theme.
 
-Or you could just do like I did, and [grab an image of cardboard](http://designpackagingandtapes.co.za/wp-content/uploads/2015/09/cardboard.jpg)  from Google.
+Or you could just do like I did, and [grab an image of cardboard](http://designpackagingandtapes.co.za/wp-content/uploads/2015/09/cardboard.jpg) from Google.
 
 ![Cardboard background](https://dl.dropboxusercontent.com/s/vl9p63jxyv0cvpz/wiki_cardboard.png)
 ¯\\\_(ツ)\_/¯
@@ -14,6 +14,11 @@ Every person has their own favorite font. Maybe you like Roboto? Perhaps Verdana
 ```
 DISCLAIMER: I do not endorse using Comic Sans with my theme.
 ```
+
+As of [November 1 2018](https://github.com/PlusInsta/discord-plus/commit/e5df96801bb5b9fa952a66414b3132c4f647c60f), there are three different places you can set fonts:
+
+UI (normal display font), headers (titles, names, etc.) and text (messages). The default fonts included with the theme were picked by me for legibility and style, but you can set them to anything you'd like. You can even set them all to the same font, if you really want to.
+
 #### The roundness
 This should be self-explanatory if you know what a circle is. My theme is full of round things; round corners, round profile pictures, round message boxes, you name it. But maybe you hate shapes. Maybe you'd rather just look at square boxes. Well, I gave you the option to do just that.
 
@@ -25,7 +30,9 @@ By default, the theme comes with an accent color that matches the background. Bu
 
 ## Help! X element is unthemed/broken/looks odd!
 Open an issue.
-It'd be preferable if you could give me some CSS, HTML, or at least tell me what feature it is and how I can get to it. If it's a third-party plugin or a userscript, you'll have to link me that too.
+It'd be preferable if you could tell me what feature it is and how I can get to it. If it's a third-party plugin or a userscript, you'll have to link me that to it or give me the name it has on PluginRepo, along with the author and version you're using. I've already added support for a few different plugins.
+
+Please keep in mind that I won't add code if it's redundant. For instance, if a plugin already uses the `changelog modal` code to display a window, I don't have to add code specific to that plugin. I try to fix my code on an app-wide basis before implementing hacks for minor features that rely on it.
 
 ## Why is it 2.0 and not 1.0?
 Because I actually started working on this theme way back in March, but decided not to release it.
@@ -35,23 +42,22 @@ After encouragement from friends, I made my theme available here on GitHub under
 Three things could've happened.
 
 ### 1: Discord changed their class names
-#### If you're using a release
-You should start by checking if there's a new release available.
-If I haven't made any new releases since then, open an issue.
-#### If you're not using a release
-Check if I made any new commits. If I did, download them to see if they work.
-If they don't, open an issue.
+Sometimes, Discord changes internal reference names that I use to theme stuff. A long time ago, I'd have to chase down these new randomized names and fix my code with them. However, as of [December 1 2018](https://github.com/PlusInsta/discord-plus/commit/3eba8ea59f99df6eb12bb0450938d1593cea836c), I've started using BandagedBD's normalized classes to mitigate the issue.
+
+What does that mean for you? Mostly, that you'll have to wait for me to migrate the code to normalized classes. Once it's fixed, it shouldn't be a problem in the future, unless Discord explicitly changes the way backgrounds work. For now, open an issue and I'll take a look at it. However, if it's something as grave as the background not working, chances are I'm already working on fixing it.
 
 ### 2: The background image got taken down
-It might be because my [background](https://imgur.com/3AiL3yN), which is hosted on Imgur, got taken down. In the unlikely event that something like that happens, open an issue and I'll see what I can do.
+It might be because my [background](https://imgur.com/3AiL3yN), which is hosted on Imgur, got taken down. In the unlikely event that something like that happens, let me know in an issue and I'll host it somewhere else.
 
-### 3: BetterDiscord broke
-It could simply be because BetterDiscord broke. In that case, I can't help you.
+You're not allowed to host my background anywhere else, by the way. Use your own background instead.
+
+### 3: BandagedBetterDiscord broke
+It could simply be because BandagedBetterDiscord broke. In that case, I can't help you. Try re-installing BandagedBD and see if it fixes your issue.
 
 ## I want to contribute to the theme!
 That's great to hear!
 
-First of all, make sure you've read the [design rules](https://github.com/PlusInsta/discord-plus/wiki/Design-goals) and/or went through my code at least once. If you feel like you've got a general feeling of how the theme works, I'm open to suggestions! Be it a part you feel is inconsistent, a better solution to a problem, or even a whole new part of the theme for things I haven't added yet, open a pull request and I'll see what I can do.
+First of all, make sure you've taken a look at the [design rules](https://github.com/PlusInsta/discord-plus/wiki/Design-goals) and/or went through my code at least once to get a feel for what I do. If you think you've got a general feeling of how my theme is made, I'm open to suggestions! Be it a part you feel is inconsistent, a better solution to a problem, or even a whole new part of the theme for things I haven't added yet, open a pull request and I'll see what I can do.
 
 ## Can I join your server?
 No.
@@ -59,7 +65,9 @@ No.
 But I might make a new server dedicated to this theme (and maybe future GitHub projects of mine) if demand for it is shown.
 
 ## Why's X element missing?!
-If you're talking about **your discriminator being gone from the bottom left** or **the typing indicator not having text**, those are because I like minimalism. If it's something else, that's not supposed to happen and should be filed as an issue.
+If you're talking about **your discriminator being gone from the bottom left**, **the "friends online" counter on the top left being invisible**, or **the typing indicator not having text**, those are gone for minimalism's sake. You can see who's typing from the member list, or if you're in a DM, it's obvious who else is typing.
+
+Anything else is likely an issue.
 
 ## Discord should hire you!
 Haha...
