@@ -65,7 +65,7 @@ No.
 But I might make a new server dedicated to this theme (and maybe future GitHub projects of mine) if demand for it is shown.
 
 ## Why's X element missing?!
-If you're talking about **your discriminator being gone from the bottom left**, **the "friends online" counter on the top left being invisible**, or **the typing indicator not having text**, those are gone for minimalism's sake. You can see who's typing from the member list, or if you're in a DM, it's obvious who else is typing.
+If you're talking about **your discriminator being gone from the bottom left**, **the gift icon not being in the message bar**, **the "friends online" counter on the top left being invisible**, or **the typing indicator not having text**, those are gone for minimalism's sake. You can see who's typing if you hover over the three dots, you can gift Nitro from Settings, your discriminator is in your profile, and you can see which of your friends are online in the Friends list.
 
 Anything else is likely an issue.
 
