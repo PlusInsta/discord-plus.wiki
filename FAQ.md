@@ -35,7 +35,7 @@ It'd be preferable if you could tell me what feature it is and how I can get to 
 Please keep in mind that I won't add code if it's redundant. For instance, if a plugin already uses the `changelog modal` code to display a window, I don't have to add code specific to that plugin. I try to fix my code on an app-wide basis before implementing hacks for minor features that rely on it.
 
 ## Why is it 2.0 and not 1.0?
-Because I actually started working on this theme way back in March, but decided not to release it.
+Because I actually started working on this theme way back in March 2018, but decided not to release it.
 After encouragement from friends, I made my theme available here on GitHub under version number 2.0.
 
 ## The background is black. What happened?
