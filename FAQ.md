@@ -1,32 +1,45 @@
 ## In what ways can I customize the theme?
-There are four main variables at the top of the theme:
-#### The background
-The background image that comes by default was made by me, but you can change it to anything you'd like as long as you have an URL or hex value.
-Have an image on your computer that you want to use? I recommend using [Imgur](https://imgur.com) to upload it, then paste the URL into your theme.
+There are several variables at the top of the theme file:
+#### Background
+`--background`
 
-Or you could just do like I did, and [grab an image of cardboard](http://designpackagingandtapes.co.za/wp-content/uploads/2015/09/cardboard.jpg) from Google.
+The background image that comes by default was made by me, but you can change it to anything you'd like as long as you have an URL or hex value.
+Have an image on your computer that you want to use? I recommend using [Imgur](https://imgur.com) to upload it, then paste the URL into your theme. You can also convert the image to [base64](https://www.base64encode.org), but I don't recommend it.
+
+If you're not feeling creative, you can [grab an image of cardboard](http://designpackagingandtapes.co.za/wp-content/uploads/2015/09/cardboard.jpg) from Google.
 
 ![Cardboard background](https://dl.dropboxusercontent.com/s/vl9p63jxyv0cvpz/wiki_cardboard.png)
 ¯\\\_(ツ)\_/¯
 
-#### The font
+#### Accent Color
+`--accent-color`
+
+By default, the theme comes with an accent color that matches the background. But, if you had, say, a [Razer](https://www.dropbox.com/s/kabkzyas3q4iley/wiki_razer.png?dl=0) [background](http://www.legitreviews.com/wp-content/uploads/2016/07/Denial-esports-professional-gaming-razer-logo-2.jpg), you'd obviously want the accent color to be green. With this option, you can change the accent color to anything you'd like.
+
+If you need help on setting the value, try [Google's color picker](https://www.google.com/search?&q=rgb+color+picker).
+
+#### The Fonts
+`--font`
+`--font-text`
+`--font-header`
+
 Every person has their own favorite font. Maybe you like Roboto? Perhaps Verdana is more your thing. Or maybe your favorite font is Comic Sans! Either way, you can use any font as long as it's installed on your device.
-```
-DISCLAIMER: I do not endorse using Comic Sans with my theme.
-```
 
-As of [November 1 2018](https://github.com/PlusInsta/discord-plus/commit/e5df96801bb5b9fa952a66414b3132c4f647c60f), there are three different places you can set fonts:
+As of [November 1 2018](https://github.com/PlusInsta/discord-plus/commit/e5df96801bb5b9fa952a66414b3132c4f647c60f), you can set fonts for three different types of text:
 
-UI (normal display font), headers (titles, names, etc.) and text (messages). The default fonts included with the theme were picked by me for legibility and style, but you can set them to anything you'd like. You can even set them all to the same font, if you really want to.
+Display (UI), body (messages), and headers (titles, names, etc.) The default fonts included with the theme were picked by me for legibility and style, but you can set them to anything you'd like. You can even set them all to the same font, if you can't think of anything else.
 
-#### The roundness
-This should be self-explanatory if you know what a circle is. My theme is full of round things; round corners, round profile pictures, round message boxes, you name it. But maybe you hate shapes. Maybe you'd rather just look at square boxes. Well, I gave you the option to do just that.
+#### Roundness
+`--roundness`
 
-...or you could set the roundness to max and witness [true chaos](https://www.dropbox.com/s/h8iypbjp5iuduwd/wiki_truechaos.png?dl=0).
+This variable is self-explanatory if you know what a circle is. My theme rounds a lot of things: corners, profile pictures, images, you name it. But maybe you hate circles. Maybe you'd rather just look at squares. Or maybe it's just a bit too round for your tastes. Well, I gave you the option to change it to your liking.
 
-#### The accent color
-By default, the theme comes with an accent color that matches the background. But, if you had, say, a [Razer](https://www.dropbox.com/s/kabkzyas3q4iley/wiki_razer.png?dl=0) [background](http://www.legitreviews.com/wp-content/uploads/2016/07/Denial-esports-professional-gaming-razer-logo-2.jpg), you'd obviously want the accent color to be green. With this option, you can change the accent color to anything you'd like. If you need help on setting the value, try [Google's color picker](https://www.google.com/search?&q=rgb+color+picker).
+...oh yeah, and if you set the value to 50%, [this happens](https://www.dropbox.com/s/h8iypbjp5iuduwd/wiki_truechaos.png?dl=0).
 
+#### Spacing
+`--spacing`
+
+Work in progress variable that sets the global margins and padding. This was introduced on [March 11 2019](https://github.com/PlusInsta/discord-plus/commit/4a95a05786c997f348fac980722d9baa96f1e618). This variable's purpose is to allow you to disable or decrease the spacing, to make the window more compact. This currently only affects the app window padding and titlebar, but I plan to make it compatible with everything.
 
 ## Help! X element is unthemed/broken/looks odd!
 Open an issue.
@@ -59,15 +72,17 @@ That's great to hear!
 
 First of all, make sure you've taken a look at the [design rules](https://github.com/PlusInsta/discord-plus/wiki/Design-goals) and/or went through my code at least once to get a feel for what I do. If you think you've got a general feeling of how my theme is made, I'm open to suggestions! Be it a part you feel is inconsistent, a better solution to a problem, or even a whole new part of the theme for things I haven't added yet, open a pull request and I'll see what I can do.
 
-## Can I join your server?
-No.
-
-But I might make a new server dedicated to this theme (and maybe future GitHub projects of mine) if demand for it is shown.
-
 ## Why's X element missing?!
 If you're talking about **your discriminator being gone from the bottom left**, **the gift icon not being in the message bar**, **the "friends online" counter on the top left being invisible**, or **the typing indicator not having text**, those are gone for minimalism's sake. You can see who's typing if you hover over the three dots, you can gift Nitro from Settings, your discriminator is in your profile, and you can see which of your friends are online in the Friends list.
 
 Anything else is likely an issue.
+
+## Can I join your server?
+My server is a server for people to chill, discuss stuff and send memes. There main rule is "don't be a dick".
+If you agree with the terms above, you may join.
+https://discord.gg/tgtDuwe
+
+**People under 13 are not allowed on my server. Ask your parents for permission before going online.** If I find out you are below this age, I will kick you without hesitation.
 
 ## Discord should hire you!
 Haha...
@@ -75,8 +90,8 @@ no.
 
 Seriously though, my thing is more customization. If Discord looked like this by default, there'd be no fun in me even trying!
 
-## Make another theme. NOW.
+## Make another theme. NOW!
 https://github.com/PlusInsta/youtube-plus/
 
 ## My question isn't listed
-If it's something regarding the theme that doesn't fit neither issues or pull requests, you can contact me on Discord (@Insta#0041).
+If it's something regarding the theme that doesn't fit neither issues or pull requests, and you don't want to join my server, you can contact me on Discord directly (@Insta#0041). **Please don't send a friend request if you're not going to ask a question.**
