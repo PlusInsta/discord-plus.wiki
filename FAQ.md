@@ -43,12 +43,12 @@ Work in progress variable that sets the global margins and padding. This was int
 
 ## Help! X element is unthemed/broken/looks odd!
 Open an issue.
-It'd be preferable if you could tell me what feature it is and how I can get to it. If it's a third-party plugin or a userscript, you'll have to link me that to it or give me the name it has on PluginRepo, along with the author and version you're using. I've already added support for a few different plugins.
+It'd be preferable if you could tell me what feature it is and how I can get to it. If it's a third-party plugin or a userscript, you'll have to link me to it or give me its PluginRepo name, along with the author's name and version you're using. I've already added support for a few different plugins, and plan on adding as many as I need to.
 
 Please keep in mind that I won't add code if it's redundant. For instance, if a plugin already uses the `changelog modal` code to display a window, I don't have to add code specific to that plugin. I try to fix my code on an app-wide basis before implementing hacks for minor features that rely on it.
 
-## Why is it 2.0 and not 1.0?
-Because I actually started working on this theme way back in March 2018, but decided not to release it.
+## Why is the first release 2.0 and not 1.0?
+Because I actually started working on this theme way back in March 2018, but decided against releasing it.
 After encouragement from friends, I made my theme available here on GitHub under version number 2.0.
 
 ## The background is black. What happened?
