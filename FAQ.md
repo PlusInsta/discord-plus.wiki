@@ -96,4 +96,4 @@ Seriously though, my thing is more customization. If Discord looked like this by
 https://github.com/PlusInsta/youtube-plus/
 
 ## My question isn't listed
-If it's something regarding the theme that doesn't fit neither issues or pull requests, and you don't want to join my server, you can contact me on Discord directly (@Insta#0041). **Please don't send a friend request if you're not going to ask a question.**
+If it's something regarding the theme that doesn't fit neither issues or pull requests, and you don't want to join my server, you can tweet at me on [Twitter](https://twitter.com/realPlusInsta) or contact me on Discord directly (@Insta#0041). **Please don't contact me directly if you're not going to ask a question related to the theme.**
