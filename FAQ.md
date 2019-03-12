@@ -78,11 +78,13 @@ If you're talking about **your discriminator being gone from the bottom left**, 
 Anything else is likely an issue.
 
 ## Can I join your server?
-My server is a server for people to chill, discuss stuff and send memes. There main rule is "don't be a dick".
-If you agree with the terms above, you may join.
-https://discord.gg/tgtDuwe
+Whether you're joining for support or to hang out, my server is a place for people to chill, discuss stuff and send memes.
 
-**People under 13 are not allowed on my server. Ask your parents for permission before going online.** If I find out you are below this age, I will kick you without hesitation.
+**To join, you must read the _[Totally Legit Discord Plus Support Server Terms of Service](https://www.dropbox.com/s/z0exjan7eonbhtk/DiscordPlusTOS.docx)_.**
+
+[here's the link you're looking for](https://discord.gg/2Jwh2nS).
+
+
 
 ## Discord should hire you!
 Haha...
