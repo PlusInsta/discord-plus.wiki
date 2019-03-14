@@ -1,24 +1,26 @@
 ## In what ways can I customize the theme?
 There are several variables at the top of the theme file:
-#### Background
+### Background
 `--background`
 
-The background image that comes by default was made by me, but you can change it to anything you'd like as long as you have an URL or hex value.
-Have an image on your computer that you want to use? I recommend using [Imgur](https://imgur.com) to upload it, then paste the URL into your theme. You can also convert the image to [base64](https://www.base64encode.org), but I don't recommend it.
+The background image that comes by default was made by me, but you can change it to anything you'd like as long as you have an URL or hex value. Simply copy the link to an image or find the hex value for the color you want, and paste it.
 
-If you're not feeling creative, you can [grab an image of cardboard](http://designpackagingandtapes.co.za/wp-content/uploads/2015/09/cardboard.jpg) from Google.
+Have an image on your computer that you want to use? I recommend using [Imgur](https://imgur.com) to upload it, then paste the URL into your theme. You can also convert the image to [base64](https://www.base64encode.org) and [use it as an URL](https://css-tricks.com/data-uris/), but I don't recommend that if you're a beginner.
+
+If you want to try this now, but don't have any images, you can copy the link to this [image of cardboard](http://designpackagingandtapes.co.za/wp-content/uploads/2015/09/cardboard.jpg) and paste it.
 
 ![Cardboard background](https://dl.dropboxusercontent.com/s/vl9p63jxyv0cvpz/wiki_cardboard.png)
-¯\\\_(ツ)\_/¯
 
-#### Accent Color
+¯\\\_(ツ)\_/¯ whatever floats your boat, i guess.
+
+### Accent Color
 `--accent-color`
 
 By default, the theme comes with an accent color that matches the background. But, if you had, say, a [Razer](https://www.dropbox.com/s/kabkzyas3q4iley/wiki_razer.png?dl=0) [background](http://www.legitreviews.com/wp-content/uploads/2016/07/Denial-esports-professional-gaming-razer-logo-2.jpg), you'd obviously want the accent color to be green. With this option, you can change the accent color to anything you'd like.
 
 If you need help on setting the value, try [Google's color picker](https://www.google.com/search?&q=rgb+color+picker).
 
-#### The Fonts
+### The Fonts
 `--font`
 `--font-text`
 `--font-header`
@@ -29,14 +31,14 @@ As of [November 1 2018](https://github.com/PlusInsta/discord-plus/commit/e5df968
 
 Display (UI), body (messages), and headers (titles, names, etc.) The default fonts included with the theme were picked by me for legibility and style, but you can set them to anything you'd like. You can even set them all to the same font, if you can't think of anything else.
 
-#### Roundness
+### Roundness
 `--roundness`
 
 This variable is self-explanatory if you know what a circle is. My theme rounds a lot of things: corners, profile pictures, images, you name it. But maybe you hate circles. Maybe you'd rather just look at squares. Or maybe it's just a bit too round for your tastes. Well, I gave you the option to change it to your liking.
 
 ...oh yeah, and if you set the value to 50%, [this happens](https://www.dropbox.com/s/h8iypbjp5iuduwd/wiki_truechaos.png?dl=0).
 
-#### Spacing
+### Spacing
 `--spacing`
 
 ~~Work in progress variable that sets the global margins and padding. This was introduced on [March 11 2019](https://github.com/PlusInsta/discord-plus/commit/4a95a05786c997f348fac980722d9baa96f1e618). This variable's purpose is to allow you to disable or decrease the spacing, to make the window more compact. This currently only affects the app window padding and titlebar, but I plan to make it compatible with everything.~~
