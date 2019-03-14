@@ -39,7 +39,9 @@ This variable is self-explanatory if you know what a circle is. My theme rounds 
 #### Spacing
 `--spacing`
 
-Work in progress variable that sets the global margins and padding. This was introduced on [March 11 2019](https://github.com/PlusInsta/discord-plus/commit/4a95a05786c997f348fac980722d9baa96f1e618). This variable's purpose is to allow you to disable or decrease the spacing, to make the window more compact. This currently only affects the app window padding and titlebar, but I plan to make it compatible with everything.
+~~Work in progress variable that sets the global margins and padding. This was introduced on [March 11 2019](https://github.com/PlusInsta/discord-plus/commit/4a95a05786c997f348fac980722d9baa96f1e618). This variable's purpose is to allow you to disable or decrease the spacing, to make the window more compact. This currently only affects the app window padding and titlebar, but I plan to make it compatible with everything.~~
+
+The development on this has been temporarily suspended because of [issue #12](https://github.com/PlusInsta/discord-plus/issues/12). I thought I could use the `master` branch for this, but turns out that's not the case. Commit [`3461a1d`](https://github.com/PlusInsta/discord-plus/commit/3461a1d4f4b74aee1b5f92eb39296bb8587daa56) removes this variable.
 
 ## Help! X element is unthemed/broken/looks odd!
 Open an issue.
