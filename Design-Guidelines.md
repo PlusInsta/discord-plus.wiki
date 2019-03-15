@@ -20,7 +20,7 @@ In case you haven't noticed, Discord's main components are always just within re
 
 If you look closely, you'll notice there's a good distance between on-screen components, and everything is round and translucent. There's 10 pixels between everything, and 10 pixels between the border of the window and Discord app itself. Personally, I think it looks good, but as with all designs there's always going to be someone who hates it. You can at least disable the roundness if you want.
 
-If demand is shown for it, I'll implement a variable that lets you control global margins. However, that would take considerable effort to do, and I can't guarantee anything besides the default will work.
+If enough demand is shown for it, I'll implement a variable that lets you control global margins. However, that would take considerable effort to do, and I can't guarantee anything above 10 pixels will work without making it look bad.
 
 ## Guideline 3: Easy on the eyes
 We all use the dark theme for one distinct reason: It's easy on our eyes. As someone who uses black themes on my phone (shoutout to Swift Black and substratum), I simply can't live without it. However, I think Discord's choice of _grey_ is ultimately boring for a client that touts itself as being for "gamers", on top of their chosen shade of grey being annoyingly light.
@@ -36,12 +36,12 @@ To sum it up, translucency's an aesthetic choice that's becoming more and more o
 ![Top left of Discord+'s window on Windows](https://dl.dropboxusercontent.com/s/lh1kit1xyj7nidm/discordplus.PNG)
 
 ## Guideline 5: Consistency
-Did you read the tagline for the repo and think to yourself: "Material Theme? What the hell is that?"
-Well, if you did, I'll sum it up for you: It's what Google called their new cross-platform design. It's sleek and modern, featuring Round Stuff™. However, Google's designs weren't always this consistent. A quick Google search (ironically) reveals just how broken their old Material Design was. If it weren't for this reform, I wouldn't have gotten the inspiration to make this theme.
+Did you read the tagline and think to yourself: "Material Theme? What's that?"
+Well, I'll sum it up for you: It's what Google called their new cross-platform design. It's sleek and modern, featuring Round Stuff™. If it weren't for this reform, I wouldn't have gotten the inspiration to make this theme.
 
-While my theme doesn't actually follow the rules for Material Theme, it was inspired by updates to the Google App on Android, as well as Google Keep, all of which use card-based designs. I'm trying to aim for a high level of consistency, within a margin of error to accommodate for individual features.
+While my theme is nothing like Material Design _at all_, I was inspired by updates to the Google App on Android, as well as Google Keep, both which use card-based designs. I'm trying to aim for a high level of consistency, within a margin of error to accommodate for unique features.
 
-## Guideline 6: Spice it up every once in a while
+## Make things unique
 I think designs would be boring if nothing ever changed. Remember when YouTube changed their layout for the millionth time? Remember being part of the crowd who hated it? Well, looking back, you probably got used to the new layout.
 The same goes for pretty much every design: if you don't try something new, it'll get boring. The next few examples I'm gonna give are one-off changes that I might have kept or removed from the theme.
 
