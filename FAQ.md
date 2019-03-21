@@ -86,7 +86,7 @@ Whether you're joining for support or to hang out, my server is a place for peop
 
 **To join, you must read the _[Totally Legit Discord Plus Support Server Terms of Service](https://www.dropbox.com/s/z0exjan7eonbhtk/DiscordPlusTOS.docx)_.**
 
-[here's the link you're looking for](https://discord.gg/2Jwh2nS).
+[here's the link you're looking for](https://bit.ly/DiscordPlusServer).
 
 
 
