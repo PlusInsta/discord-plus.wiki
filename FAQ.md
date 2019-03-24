@@ -45,6 +45,51 @@ This variable is self-explanatory if you know what a circle is. My theme rounds 
 
 The development on this has been temporarily suspended because of [issue #12](https://github.com/PlusInsta/discord-plus/issues/12). I thought I could use the `master` branch for this, but turns out that's not the case. Commit [`3461a1d`](https://github.com/PlusInsta/discord-plus/commit/3461a1d4f4b74aee1b5f92eb39296bb8587daa56) removes this variable.
 
+## Can I customize the code locally?
+Sure you can! Just drop CSS at the bottom of the file and it'll take precedence over my theme. If necessary, use `!important`.
+
+Below are some cool hacks made by yours truly that can be pasted into the theme.
+
+### Rounded window
+
+NOTE: For this to work, Enable Transparency must be on in BandagedBD settings.
+
+```
+html {
+	background-color: transparent !important;
+	margin: 5px;
+}
+
+.da-appMount {
+	border-radius: var(--roundness);
+	height: calc(100vh - 10px) !important;
+	width: calc(100vw - 10px) !important;
+	box-shadow: 0 0 5px black;
+}
+```
+
+![Image](https://cdn.discordapp.com/attachments/540278436170694666/559386104902582284/unknown.png)
+
+### Completely transparent window
+
+This will make the window transparent, and also makes the element backgrounds darker for visibility's sake.
+
+```
+:root {
+	--background: transparent;
+	--transparency: rgba(0,0,0,.8);
+	--transparency-dark: rgba(0,0,0,.85);
+	--transparency-darker: rgba(0,0,0,.88);
+	--transparency-darker: rgba(0,0,0,.9);
+}
+
+html {
+	background: transparent !important;
+}
+```
+
+![Image](https://cdn.discordapp.com/attachments/540278436170694666/559388808681095188/unknown.png)
+
 ## Help! X element is unthemed/broken/looks odd!
 Open an issue.
 It'd be preferable if you could tell me what feature it is and how I can get to it. If it's a third-party plugin or a userscript, you'll have to link me to it or give me its PluginRepo name, along with the author's name and version you're using. I've already added support for a few different plugins, and plan on adding as many as I need to.
@@ -54,22 +99,6 @@ Please keep in mind that I won't add code if it's redundant. For instance, if a 
 ## Why is the first release 2.0 and not 1.0?
 Because I actually started working on this theme way back in March 2018, but decided against releasing it.
 After encouragement from friends, I made my theme available here on GitHub under version number 2.0.
-
-## The background is black. What happened?
-Three things could've happened.
-
-### 1: Discord changed their class names
-Sometimes, Discord changes internal reference names that I use to theme stuff. A long time ago, I'd have to chase down these new randomized names and fix my code with them. However, as of [December 1 2018](https://github.com/PlusInsta/discord-plus/commit/3eba8ea59f99df6eb12bb0450938d1593cea836c), I've started using BandagedBD's normalized classes to mitigate the issue.
-
-What does that mean for you? Mostly, that you'll have to wait for me to migrate the code to normalized classes. Once it's fixed, it shouldn't be a problem in the future, unless Discord explicitly changes the way backgrounds work. For now, open an issue and I'll take a look at it. However, if it's something as grave as the background not working, chances are I'm already working on fixing it.
-
-### 2: The background image got taken down
-It might be because my [background](https://imgur.com/3AiL3yN), which is hosted on Imgur, got taken down. In the unlikely event that something like that happens, let me know in an issue and I'll host it somewhere else.
-
-You're not allowed to host my background anywhere else, by the way. Use your own background instead.
-
-### 3: BandagedBetterDiscord broke
-It could simply be because BandagedBetterDiscord broke. In that case, I can't help you. Try re-installing BandagedBD and see if it fixes your issue.
 
 ## I want to contribute to the theme!
 That's great to hear!
