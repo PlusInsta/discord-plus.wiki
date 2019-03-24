@@ -20,7 +20,7 @@ In case you haven't noticed, Discord's main components are always just within re
 
 If you look closely, you'll notice there's a good distance between on-screen components, and everything is round and translucent. There's 10 pixels between everything, and 10 pixels between the border of the window and Discord app itself. Personally, I think it looks good, but as with all designs there's always going to be someone who hates it. You can at least disable the roundness if you want.
 
-If enough demand is shown for it, I'll implement a variable that lets you control global margins. However, that would take considerable effort to do, and I can't guarantee anything above 10 pixels will work without making it look bad.
+Once BetterDiscord v2 rolls out, I'll work on adding a `--spacing` variable that can control this. However, it will be a slider, with the maximum value being 15 pixels and the lowest being 0 pixels. This is to avoid unintentional side effects.
 
 ## Guideline 3: Easy on the eyes
 We all use the dark theme for one distinct reason: It's easy on our eyes. As someone who uses black themes on my phone (shoutout to Swift Black and substratum), I simply can't live without it. However, I think Discord's choice of _grey_ is ultimately boring for a client that touts itself as being for "gamers", on top of their chosen shade of grey being annoyingly light.
@@ -47,9 +47,11 @@ The same goes for pretty much every design: if you don't try something new, it'l
 
 These are all gimmicks that I threw in there without much thought. Here's a list of those I can remember:
 
-### _lowercase italics, occasionally_
+### _lowercase italics_
 
-Seen in: Certain headers and search boxes
+**This is now a key element.**
+
+It can be seen in certain headers. 
 
 ![lowercase italics](https://dl.dropboxusercontent.com/s/q5f239u8k3ucgtq/wiki_lowercaseitalics.PNG)
 
@@ -61,13 +63,13 @@ Last seen on: Pinned messages
 
 ![colorless](https://dl.dropboxusercontent.com/s/5gs0ryh2yuvvdg2/wiki_colors.PNG)
 
-### Removing text for the sake of minimalism
+### Removing text for minimalism's sake
 
-Seen in: "People are typing" bar
-
-![minimalism](https://dl.dropboxusercontent.com/s/clco8mg6a8m5734/wiki_minimalistic_typing.png)
+Examples: Typing indicator, Online Friends counter, Gift Nitro button in message bar
 
 **As of [February 19, 2019](https://github.com/PlusInsta/discord-plus/commit/d9b9a14b9b02e95abc2c5b008d07de5c7792fc69), you can hover over the indicator to see who's typing.**
+
+![minimalism](https://dl.dropboxusercontent.com/s/clco8mg6a8m5734/wiki_minimalistic_typing.png)
 
 # The bottom line: Aesthetic & practical
 You scrolled all the way down here, so I might as well say it.
