@@ -13,6 +13,8 @@ Have you ever tried taking a photo in the dark with your phone, only to realize 
 
 This theme aims to maintain a contrast between dark and light, making neither one or the other overblown. This is technically a sub-rule of rule #1, since it affects usability and legibility of text. The priority is to make things visible no matter what background or accent color you're using.
 
+Text shadows and box shadows are used to give elements more contrast. Starting with the typing indicator, any element that is above a colored background must have a text shadow applied to it. This goes for unread badges and 
+
 ## Guideline 2: Card-based UI
 In case you haven't noticed, Discord's main components are always just within reach of each other, despite not being directly connected. I wanted my theme to feel more spacious than regular Discord, with more air to look at the background, yet without removing anything. To accomplish this, I used what Google's design team likes to call "cards". Except with Discord+, the entire UI is based on cards.
 
