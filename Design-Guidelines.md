@@ -55,14 +55,6 @@ It can be seen in certain headers.
 
 ![lowercase italics](https://dl.dropboxusercontent.com/s/q5f239u8k3ucgtq/wiki_lowercaseitalics.PNG)
 
-### Grayscale until hovered over
-
-**This was removed in v2.0.3.**
-
-Last seen on: Pinned messages
-
-![colorless](https://dl.dropboxusercontent.com/s/5gs0ryh2yuvvdg2/wiki_colors.PNG)
-
 ### Removing text for minimalism's sake
 
 Examples: Typing indicator, Online Friends counter, Gift Nitro button in message bar
@@ -70,6 +62,14 @@ Examples: Typing indicator, Online Friends counter, Gift Nitro button in message
 **As of [February 19, 2019](https://github.com/PlusInsta/discord-plus/commit/d9b9a14b9b02e95abc2c5b008d07de5c7792fc69), you can hover over the indicator to see who's typing.**
 
 ![minimalism](https://dl.dropboxusercontent.com/s/clco8mg6a8m5734/wiki_minimalistic_typing.png)
+
+### Grayscale until hovered over
+
+**This was removed in v2.0.3.**
+
+Last seen on: Pinned messages
+
+![colorless](https://dl.dropboxusercontent.com/s/5gs0ryh2yuvvdg2/wiki_colors.PNG)
 
 # The bottom line: Aesthetic & practical
 You scrolled all the way down here, so I might as well say it.
