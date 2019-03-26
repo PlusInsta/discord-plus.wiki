@@ -104,6 +104,10 @@ Please keep in mind that I won't add code if it's redundant. For instance, if a 
 Because I actually started working on this theme way back in March 2018, but decided against releasing it.
 After encouragement from friends, I made my theme available here on GitHub under version number 2.0.
 
+Some working titles include "Insta's Theme", "InstaTheme", and "Complete+". Of things to note about the initial version of the theme, I used backdrop-filter to have blurred backgrounds, the font was Product Sans by Google, and spacing didn't exist until 1.8 (April 25, 2018).
+
+If you're interested in a bit of Discord+ history, [here's a link to the original "about" file](https://www.dropbox.com/s/munfl7c76wwelnh/Insta_theme_about.txt?dl=0) that I used to keep track of changes I made to the theme. It's rough and very historically inaccurate, but then again, Dropbox (which is what I used to share the theme with my friends) doesn't exactly have any version control like GitHub does :P
+
 ## I want to contribute to the theme!
 That's great to hear!
 
