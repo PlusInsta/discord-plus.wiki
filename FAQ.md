@@ -90,6 +90,10 @@ html {
 
 ![Image](https://cdn.discordapp.com/attachments/540278436170694666/559388808681095188/unknown.png)
 
+If you have both of these hacks active at once, it'll create a glass window effect!
+
+![Glass window effect](https://cdn.discordapp.com/attachments/554914810786217995/560023925279555594/unknown.png)
+
 ## Help! X element is unthemed/broken/looks odd!
 Open an issue.
 It'd be preferable if you could tell me what feature it is and how I can get to it. If it's a third-party plugin or a userscript, you'll have to link me to it or give me its PluginRepo name, along with the author's name and version you're using. I've already added support for a few different plugins, and plan on adding as many as I need to.
