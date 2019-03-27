@@ -115,6 +115,10 @@ That's great to hear!
 
 First of all, make sure you've taken a look at the [design rules](https://github.com/PlusInsta/discord-plus/wiki/Design-goals) and/or went through my code at least once to get a feel for what I do. If you think you've got a general feeling of how my theme is made, I'm open to suggestions! Be it a part you feel is inconsistent, a better solution to a problem, or even a whole new part of the theme for things I haven't added yet, open a pull request and I'll see what I can do.
 
+Contributors are credited on GitHub and in the Source Code theme's description. In the description, they're sorted by contributions, and then alphabetically.
+
+![Contributions](https://cdn.discordapp.com/attachments/560369937084973067/560369951437750302/unknown.png)
+
 ## Why's X element missing?!
 If you're talking about **your discriminator being gone from the bottom left**, **the gift icon not being in the message bar**, **the "friends online" counter on the top left being invisible**, or **the typing indicator not having text**, those are gone for minimalism's sake. You can see who's typing if you hover over the three dots, you can gift Nitro from Settings, your discriminator is in your profile, and you can see which of your friends are online in the Friends list.
 
@@ -136,7 +140,11 @@ no.
 Seriously though, my thing is more customization. If Discord looked like this by default, there'd be no fun in me even trying!
 
 ## Make another theme. NOW!
+Discord+ is my life work, but I've dabbled in other themes before.
+
 https://github.com/PlusInsta/youtube-plus/
+
+**YouTube+**, a userstyle for YouTube. Only compatible with the dark theme, and extremely barebones. Will probably break when Google inevitably redesigns the website.
 
 ## My question isn't listed
 If it's something regarding the theme that doesn't fit neither issues or pull requests, and you don't want to join my server, you can tweet at me on [Twitter](https://twitter.com/realPlusInsta) or contact me on Discord directly (@Insta#0041). **Please don't contact me directly if you're not going to ask a question related to the theme.**
