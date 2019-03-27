@@ -88,6 +88,8 @@ html {
 }
 ```
 
+**Note:** Because of the nature of this hack, you might want to choose a dark color for the `transparency` values.
+
 ![Image](https://cdn.discordapp.com/attachments/540278436170694666/559388808681095188/unknown.png)
 
 If you have both of these hacks active at once, it'll create a glass window effect!
