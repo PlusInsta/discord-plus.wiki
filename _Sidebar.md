@@ -6,3 +6,4 @@ Knowledge database:
 
 About Discord+:
 * [Design](https://github.com/PlusInsta/discord-plus/wiki/Design-Guidelines)
+* [Events](https://github.com/PlusInsta/discord-plus/wiki/Special-Events)
