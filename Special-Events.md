@@ -1,4 +1,10 @@
+Some days are more special than others, and deserve an update specific to that day.
+
+Here's a list of those that have happened so far.
+
 # [April Fool's Day 2019](https://raw.githubusercontent.com/PlusInsta/discord-plus/6a480f4d32bbfaa8df50b1bae9b5421a9160b4e1/DiscordPlus.theme.css)
+![Image](https://cdn.discordapp.com/attachments/544259294741397524/561951236224712705/unknown.png)
+
 List of changes:
 
 * Theme renamed to "Discord Minus"
