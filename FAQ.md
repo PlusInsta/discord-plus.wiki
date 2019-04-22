@@ -95,7 +95,9 @@ html {
 
 ![Image](https://cdn.discordapp.com/attachments/540278436170694666/559388808681095188/unknown.png)
 
-**NOTE:** If you have both window mods active at once, it'll create a glass window effect!
+### Glass window
+
+If you have both of the previous window mods active at once, it'll create a glass window effect!
 
 ![Glass window effect](https://cdn.discordapp.com/attachments/554914810786217995/560023925279555594/unknown.png)
 
