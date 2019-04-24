@@ -43,7 +43,9 @@ Sure you can! Just drop CSS at the bottom of the file and it'll take precedence 
 
 Below are some cool hacks made by yours truly that can be pasted into the theme.
 
-### Always show typing indicator names
+### Accessibility and functionality
+
+#### Always show typing indicator names
 
 This will make it so you don't have to hover over the typing indicator to show who's typing.
 
@@ -53,7 +55,23 @@ This will make it so you don't have to hover over the typing indicator to show w
 }
 ```
 
-### Rounded window
+#### Increase contrast
+A user recently came to me, telling me they couldn't tell which user they were selecting in the mentions autocomplete. That's when I realized, **"my theme sucks for people with accessibility needs!"**
+
+This code snippet will greatly increase the contrast in the theme:
+
+```
+:root {
+	--transparency: hsla(0, 0%, 10%, 0.68);
+	--transparency-dark: hsla(0, 0%, 10%, 0.74);
+	--transparency-darker: hsla(0, 0%, 8%, 0.82);
+}
+```
+
+
+### Eyecandy and aesthetics
+
+#### Rounded window
 
 **NOTE:** For this to work, Enable Transparency must be on in BandagedBD settings.
 
@@ -73,7 +91,7 @@ html {
 
 ![Image](https://cdn.discordapp.com/attachments/540278436170694666/559386104902582284/unknown.png)
 
-### Completely transparent window
+#### Completely transparent window
 
 This will make the window transparent, and also makes the element backgrounds darker for visibility's sake.
 
@@ -91,11 +109,11 @@ html {
 }
 ```
 
-**NOTE:** Because of the nature of this hack, you might want to choose a dark color for the `transparency` values.
+**NOTE:** Because of the nature of this hack, you might want to use the "increase contrast" hack above.
 
 ![Image](https://cdn.discordapp.com/attachments/540278436170694666/559388808681095188/unknown.png)
 
-### Glass window
+#### Glass window
 
 If you have both of the previous window mods active at once, it'll create a glass window effect!
 
