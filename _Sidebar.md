@@ -2,7 +2,7 @@
 
 Knowledge database:
 * [FAQ](https://github.com/PlusInsta/discord-plus/wiki/FAQ)
-* [Known Issues](https://github.com/PlusInsta/discord-plus/wiki/Known-Issues)
+* [Contributing](https://github.com/PlusInsta/discord-plus/wiki/Contributing)
 
 About Discord+:
 * [Design](https://github.com/PlusInsta/discord-plus/wiki/Design-Guidelines)
