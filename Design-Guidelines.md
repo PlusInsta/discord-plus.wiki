@@ -22,10 +22,8 @@ In case you haven't noticed, Discord's main components are always just within re
 
 If you look closely, you'll notice there's a good distance between on-screen components, and everything is round and translucent. There's 10 pixels between everything, and 10 pixels between the border of the window and Discord app itself. Personally, I think it looks good, but as with all designs there's always going to be someone who hates it. You can at least disable the roundness if you want.
 
-Once BetterDiscord v2 rolls out, I'll work on adding a `--spacing` variable that can control this. However, it will be a slider, with the maximum value being 15 pixels and the lowest being 0 pixels. This is to avoid unintentional side effects.
-
 ## Guideline 3: Easy on the eyes
-We all use the dark theme for one distinct reason: It's easy on our eyes. As someone who uses black themes on my phone (shoutout to Swift Black and substratum), I simply can't live without it. However, I think Discord's choice of _grey_ is ultimately boring for a client that touts itself as being for "gamers", on top of their chosen shade of grey being annoyingly light.
+We all use the dark theme for one distinct reason: It's easy on our eyes. As someone who uses black themes on my phone (shoutout to Swift Black and substratum), I simply can't live without it. However, I think Discord's choice of _grey_ is ultimately boring for a client that touts itself as being for gamers, on top of their chosen shade of grey being annoyingly light.
 
 My theme works by darkening the background behind elements, so you can see the background while still being able to read text, all while not straining your eyes.
 
@@ -42,36 +40,6 @@ Did you read the tagline and think to yourself: "Material Theme? What's that?"
 Well, I'll sum it up for you: It's what Google called their new cross-platform design. It's sleek and modern, featuring Round Stuff™. If it weren't for this reform, I wouldn't have gotten the inspiration to make this theme.
 
 While my theme is nothing like Material Design _at all_, I was inspired by updates to the Google App on Android, as well as Google Keep, both which use card-based designs. I'm trying to aim for a high level of consistency, within a margin of error to accommodate for unique features.
-
-## Make things unique
-I think designs would be boring if nothing ever changed. Remember when YouTube changed their layout for the millionth time? Remember being part of the crowd who hated it? Well, looking back, you probably got used to the new layout.
-The same goes for pretty much every design: if you don't try something new, it'll get boring. The next few examples I'm gonna give are one-off changes that I might have kept or removed from the theme.
-
-These are all gimmicks that I threw in there without much thought. Here's a list of those I can remember:
-
-### _lowercase italics_
-
-**This is now a key element.**
-
-It can be seen in certain headers. 
-
-![lowercase italics](https://dl.dropboxusercontent.com/s/q5f239u8k3ucgtq/wiki_lowercaseitalics.PNG)
-
-### Removing text for minimalism's sake
-
-Examples: Typing indicator, Online Friends counter, Gift Nitro button in message bar
-
-**As of [February 19, 2019](https://github.com/PlusInsta/discord-plus/commit/d9b9a14b9b02e95abc2c5b008d07de5c7792fc69), you can hover over the indicator to see who's typing.**
-
-![minimalism](https://dl.dropboxusercontent.com/s/clco8mg6a8m5734/wiki_minimalistic_typing.png)
-
-### Grayscale until hovered over
-
-**This was removed in v2.0.3.**
-
-Last seen on: Pinned messages
-
-![colorless](https://dl.dropboxusercontent.com/s/5gs0ryh2yuvvdg2/wiki_colors.PNG)
 
 # The bottom line: Aesthetic & practical
 You scrolled all the way down here, so I might as well say it.
