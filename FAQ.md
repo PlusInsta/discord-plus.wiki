@@ -38,6 +38,18 @@ This variable is self-explanatory if you know what a circle is. My theme rounds 
 
 ...oh yeah, and if you set the value to 50%, [this madness happens](https://www.dropbox.com/s/h8iypbjp5iuduwd/wiki_truechaos.png?dl=0).
 
+### Background colors
+> Not to be confused with the background, "background colors" are the 'backdrops' that separate Discord's elements from the theme's 'wallpaper'.
+
+`--dplus-background-dark-1` `--dplus-background-dark-2` `--dplus-background-dark-3` `--dplus-background-dark-4`
+
+`--dplus-background-light-1` `--dplus-background-light-2` `--dplus-background-light-3` `--dplus-background-light-4`
+
+**IMPORTANT:**
+Unlike the previous variables, these are _not meant_ to be freely customizable. They are on a scale of **strongest to weakest**, from 1 to 4. The purpose of their inclusion is almost exclusively for accessibility purposes, in case you don't like how bad the contrast is by default, or if you want a color instead of black/white.
+
+Variables 1 through 4 are used rather haphazardly in the code, according to how dark or light I want something to be. In other words, **there's no rules to how these colors are used**. So unless you like inconsistency, I strongly recommend changing the hue and lightness on the scale of strongest to weakest, rather than trying to make one element green, the other red, etc. because it's not intended to be used like that. 
+
 ## Can I customize the code locally?
 Sure you can! Just drop CSS at the bottom of the file and it'll take precedence over my theme. If necessary, use `!important`.
 
@@ -54,7 +66,7 @@ html {
 }
 
 .da-appMount {
-	border-radius: var(--roundness);
+	border-radius: var(--dplus-border-radius);
 	height: calc(100vh - 10px) !important;
 	width: calc(100vw - 10px) !important;
 	box-shadow: 0 0 5px black;
@@ -65,15 +77,11 @@ html {
 
 #### Completely transparent window
 
-This will make the window transparent, and also makes the element backgrounds darker for visibility's sake.
+This will make the window transparent. You may want to make your background colors darker.
 
 ```
 :root {
 	--background: transparent;
-	--transparency: rgba(0,0,0,.8);
-	--transparency-dark: rgba(0,0,0,.85);
-	--transparency-darker: rgba(0,0,0,.88);
-	--transparency-darker: rgba(0,0,0,.9);
 }
 
 html {
