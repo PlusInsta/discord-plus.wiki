@@ -144,9 +144,13 @@ Seriously though, my thing is more customization. If Discord looked like this by
 ## Make another theme NOW!!
 Discord+ is my magnum opus, but I've played around with CSS before.
 
-https://github.com/PlusInsta/youtube-plus/
+**[YouTube+](https://github.com/PlusInsta/youtube-plus/)**, a userstyle for YouTube that I've abandoned due to loss of interest. Only compatible with the dark theme, and extremely barebones. Will probably break when Google inevitably redesigns the website. **Please note that it is not updated, and might never be updated again.** Feel free to fork it if you want.
 
-**YouTube+**, a userstyle for YouTube. Only compatible with the dark theme, and extremely barebones. Will probably break when Google inevitably redesigns the website. **Please note that it is not updated, and might never be updated again.** Feel free to fork it if you want.
+I also worked on "Twitter+" at some point, long before the redesign... But in a grave mistake, I uninstalled Stylish (which had just been revealed to contain extensive tracking) before copying the CSS for it elsewhere. I lost the code permanently, and never felt like working on another theme again.
+
+I now only work on Discord+. Maybe someday, possibly after Discord is gone, I'll find another web-based platform I like and make a theme for it.
 
 ## My question isn't listed
-If it's something regarding the theme that doesn't fit neither issues or pull requests, and you don't want to join my server, you can tweet at me on [Twitter](https://twitter.com/realPlusInsta) or contact me on Discord directly (@Insta#0041). **Please don't contact me directly if you're not going to ask a question related to the theme.**
+If it's something regarding the theme that doesn't fit neither issues or pull requests, and you can't (or don't want to) join my server, you can contact me on Discord directly. My tag is @Insta#0041.
+
+**Please don't contact me directly if you're not going to ask a question related to the theme.**
