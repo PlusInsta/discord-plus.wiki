@@ -5,7 +5,7 @@ There are several variables at the top of the theme file:
 
 The background image that comes by default was made by me, but you can change it to anything you'd like as long as you have an URL or hex value. Simply copy the link to an image or find the hex value for the color you want, and paste it.
 
-Have an image on your computer that you want to use? I recommend using [Imgur](https://imgur.com) to upload it, then paste the URL into your theme. You can also convert the image to [base64](https://www.base64encode.org) and [use it as an URL](https://css-tricks.com/data-uris/), but I don't recommend that if you're a beginner.
+Have an image on your computer that you want to use? I recommend using [Imgur](https://imgur.com) to upload it, then paste the URL into your theme. You can also convert the image to [base64](https://www.base64encode.org) and [use it as an URL](https://css-tricks.com/data-uris/), but I don't recommend that if you're a beginner. **Please keep in mind that base64 images cause a lot of clutter and can decrease the loading speed of the theme.**
 
 If you want to try this now, but don't have any images, you can copy the link to this [image of cardboard](http://designpackagingandtapes.co.za/wp-content/uploads/2015/09/cardboard.jpg) and paste it.
 
@@ -32,21 +32,23 @@ As of [November 1 2018](https://github.com/PlusInsta/discord-plus/commit/e5df968
 Display (UI), text (messages), and names (usernames, titles, headers, etc.) The default fonts included with the theme were picked by me for legibility and style, but you can set them to anything you'd like. You can even set them all to the same font, if you can't think of (or don't want) anything else.
 
 ### Roundness
-`--dplus-border-radius`
+`--dplus-ui-radius`
+`--dplus-avatar-radius`
+`--dplus-server-radius`
 
-This variable is self-explanatory if you know what a circle is. My theme rounds a lot of things: corners, profile pictures, images, you name it. But maybe you hate rounded corners. Maybe you'd rather just look at squares. Or maybe it's just a bit too round for your tastes. Well, I gave you the option to change it to your liking.
+These variables are self-explanatory if you know what a circle is. My theme rounds a lot of things: corners, profile pictures, images, you name it. But maybe you hate rounded corners. Maybe you'd rather just look at squares. Or maybe it's just a bit too round for your tastes. Well now you have the option to change the roundness of the ui, avatars, and servers individually.
 
 ...oh yeah, and if you set the value to 50%, [this madness happens](https://www.dropbox.com/s/h8iypbjp5iuduwd/wiki_truechaos.png?dl=0).
 
 ### Background colors
 > Not to be confused with the background, "background colors" are the 'backdrops' that separate Discord's elements from the theme's 'wallpaper'.
 
-`--dplus-background-dark-1` `--dplus-background-dark-2` `--dplus-background-dark-3` `--dplus-background-dark-4`
+`--dplus-bg-dark-1` `--dplus-bg-dark-2` `--dplus-bg-dark-3` `--dplus-bg-dark-4`
 
-`--dplus-background-light-1` `--dplus-background-light-2` `--dplus-background-light-3` `--dplus-background-light-4`
+`--dplus-bg-light-1` `--dplus-bg-light-2` `--dplus-bg-light-3` `--dplus-bg-light-4`
 
 **IMPORTANT:**
-Unlike the previous variables, these are _not meant_ to be freely customizable. They are on a scale of **strongest to weakest**, from 1 to 4. The purpose of their inclusion is almost exclusively for accessibility purposes, in case you don't like how bad the contrast is by default, or if you want a color instead of black/white.
+Unlike the previous variables, these are _not meant_ to be freely customizable. They are on a scale of **weakest to strongest**, from 1 to 4. The purpose of their inclusion is almost exclusively for accessibility purposes, in case you don't like how bad the contrast is by default, or if you want a color instead of black/white.
 
 Variables 1 through 4 are used rather haphazardly in the code, according to how dark or light I want something to be. In other words, **there's no rules to how these colors are used**. So unless you like inconsistency, I strongly recommend changing the hue and lightness on the scale of strongest to weakest, rather than trying to make one element green, the other red, etc. because it's not intended to be used like that. 
 
@@ -55,18 +57,18 @@ Sure you can! Just drop CSS at the bottom of the file and it'll take precedence 
 
 Below are some cool hacks made by yours truly that can be pasted into the theme.
 
-**NOTE:** For these to work, Enable Transparency must be on in BandagedBD settings.
+**NOTE:** For these to work, Enable Transparency must be on in BandagedBD settings, then completely restart Discord.
 
 #### Rounded window
 
-```
+```css
 html {
 	background-color: transparent !important;
 	margin: 5px;
 }
 
 .da-appMount {
-	border-radius: var(--dplus-border-radius);
+	border-radius: var(--dplus-ui-radius);
 	height: calc(100vh - 10px) !important;
 	width: calc(100vw - 10px) !important;
 	box-shadow: 0 0 5px black;
@@ -79,14 +81,10 @@ html {
 
 This will make the window transparent. You may want to make your background colors darker.
 
-```
-:root {
-	--background: transparent;
-}
+```css
+:root { --background: transparent;}
 
-html {
-	background: transparent !important;
-}
+html { background: transparent !important; }
 ```
 
 ![Image](https://cdn.discordapp.com/attachments/540278436170694666/559388808681095188/unknown.png)
@@ -119,7 +117,7 @@ If you're interested in a bit of Discord+ history, [here's a link to the origina
 ## I want to contribute to the theme!
 That's great to hear! If you need instructions on how to get through my code, check out the [enclosed instruction book](https://github.com/PlusInsta/discord-plus/wiki/Contributing).
 
-Contributors are credited on GitHub and in the Source Code theme's description. In the description, they're sorted by contributions, and then alphabetically.
+Contributors are credited on GitHub.
 
 ![Contributions](https://cdn.discordapp.com/attachments/560369937084973067/560369951437750302/unknown.png)
 
