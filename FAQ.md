@@ -149,6 +149,6 @@ I also worked on "Twitter+" at some point, long before the redesign... But in a 
 I now only work on Discord+. Maybe someday, possibly after Discord is gone, I'll find another web-based platform I like and make a theme for it.
 
 ## My question isn't listed
-If it's something regarding the theme that doesn't fit neither issues or pull requests, and you can't (or don't want to) join my server, you can contact me on Discord directly. My tag is @Insta#0041.
+If it's something regarding the theme that doesn't fit neither issues or pull requests, and you can't (or don't want to) join my server, you can contact me on Discord directly. My tag is @Insta#0001.
 
 **Please don't contact me directly if you're not going to ask a question related to the theme.**
